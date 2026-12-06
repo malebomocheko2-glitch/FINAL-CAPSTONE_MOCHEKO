@@ -87,6 +87,8 @@ analysis.
 See the [01_ERD] folder for the diagram and Phase 1 scope
 notes, including table grain, row counts, key validation, relationship
 checks, missing values, exclusions and known integrity gaps.
+[01.ERD.pdf](https://github.com/user-attachments/files/35951796/01.ERD.pdf)
+
 
 --
 
