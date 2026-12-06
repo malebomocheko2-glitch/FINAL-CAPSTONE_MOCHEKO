@@ -88,6 +88,9 @@ See the [01_ERD] folder for the diagram and Phase 1 scope
 notes, including table grain, row counts, key validation, relationship
 checks, missing values, exclusions and known integrity gaps.
 [01.ERD.pdf](https://github.com/user-attachments/files/35951796/01.ERD.pdf)
+[SCOPE NOTES.pdf](https://github.com/user-attachments/files/35951840/SCOPE.NOTES.pdf)
+
+
 
 
 --
@@ -159,6 +162,29 @@ measures, not full net profit.
 
 ---
 
+### SQL Analysis
+
+This folder contains the SQL queries used to analyse Sizwe Coffee's business and financial performance.
+
+The queries are organised and commented by analysis phase. They cover data validation, sales and gross-margin performance, product and channel analysis, receivables, operating costs, and the evidence supporting the investment opportunity.
+
+Main file: [02_ANALYSIS (1).html](https://github.com/user-attachments/files/35951995/02_ANALYSIS.1.html)
+
+The queries were executed in Databricks SQL. Their results support the findings presented in the Python analysis, Power BI dashboard and Board Paper.
+
+### PYTHON ANALSYSIS
+
+This folder contains the Python notebook used to explore and analyse Sizwe Coffee's business and financial performance.
+
+The notebook uses Python, Pandas and Matplotlib to organise analysis results, present summary tables and create charts. It supports the interpretation of sales performance, receivables, commercial costs and other key business findings.
+
+Main file: [03_ANALYSIS.ipynb](https://github.com/user-attachments/files/35952028/03_ANALYSIS.ipynb)
+
+
+The notebook includes explanatory notes and outputs to make the analysis and findings easier to follow.
+
+---
+
 ## 💡 VENTURE MODEL AND INVESTMENT OPPORTUNITY
 The proposed investment budget is R5,000,000.
 
@@ -190,6 +216,12 @@ project; it is not an Excel workbook.
 The 2.61-year comparison is a theoretical gross-profit recovery period
 based on the base-case annual gross profit. It must not be interpreted
 as guaranteed cash payback.
+[04.MODEL.ipynb](https://github.com/user-attachments/files/35951876/04.MODEL.ipynb)
+[04. MODEL _ASSUMPPTIONS.ipynb](https://github.com/user-attachments/files/35951883/04.MODEL._ASSUMPPTIONS.ipynb)
+
+
+
+
 
 ---
 
@@ -230,6 +262,12 @@ The Power BI report contains five pages:
    base-case coverage and investment allocation
 
    Open (05_Pack.pbix) using Power BI Desktop.
+
+   ### PRESENTATION:
+   [07_PRESENTATION.pdf](https://github.com/user-attachments/files/35952136/07_PRESENTATION.pdf)
+
+   
+
 
 --
 
