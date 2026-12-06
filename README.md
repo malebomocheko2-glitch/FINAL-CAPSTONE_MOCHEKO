@@ -226,3 +226,26 @@ The Power BI report contains five pages:
    centres, distribution and marketing costs.
 5. Investment Opportunity --- proposed budget, scenario analysis,
    base-case coverage and investment allocation
+
+   Open (05_Pack.pbix) using Power BI Desktop.
+
+--
+
+### ✅ RECCOMENDATIONS AND CONCLUSION
+
+
+The evidence indicates that Sizwe Coffee's FY2025 margin decline was
+driven primarily by a shift in sales mix towards Bulk Commercial, rather
+than a broad deterioration in margins within individual product lines.
+
+The proposed response is to: - Prioritise controlled Subscription
+customer reactivation. - Pursue Wholesale recovery selectively, with
+stronger credit controls. - Monitor Bulk Commercial margin and inventory
+investment. - Improve supplier delivery reliability and monitor
+fulfilment risks. - Release the R5 million in stages against measurable
+revenue, gross-profit, cash-collection and spend milestones.
+
+The recommendation is conditional on the stated assumptions and data
+limitations. Actual performance should be reviewed quarterly, with the
+option to pause or redirect investment.
+
